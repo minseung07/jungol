@@ -1,0 +1,21 @@
+# Compiled executables named after Jungol problem numbers
+/[0-9][0-9][0-9][0-9]
+
+# Common C/C++ build outputs
+/a.out
+*.out
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.dSYM/
+/build/
+/cmake-build-*/
+
+# Local/editor metadata
+/.vscode/
+/.agents/
+/.codex/
